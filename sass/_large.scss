@@ -12,6 +12,12 @@
         margin: 0 auto;
     }
 
-
+/************************** HERO LAYOUT **************************/
+.hero{
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 0 $gutter;
+    @include img-shadow-1;
+}
 
 } // end media query

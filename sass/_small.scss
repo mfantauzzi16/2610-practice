@@ -45,7 +45,26 @@ h1 {
 
 
 
+/************************** HERO LAYOUT **************************/
+.hero {
+  position: relative;
 
+  img{
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  span{
+    position: absolute;
+    bottom: 0;
+    background-color: $color-trans-w70;
+    width: 100%;
+    padding: .8rem;
+    font-weight: $font-weight-heavy;
+    font-size: clamp(1.2rem,6vw , 3rem);
+  }
+}
 
 
 
